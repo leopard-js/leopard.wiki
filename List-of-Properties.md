@@ -1,0 +1,7 @@
+- `x`: the x-position of the sprite on the stage (in refrence to the Cartesian plane); an integer
+- `y`: the y-position of the sprite on the stage (in refrence to the Cartesian plane); an integer
+- `direction`: the way the sprite is pointing in 2D space where 90 is right, -90 is left, 0 is up, and 180 is down; an integer
+- `costumeNumber`: the initial costume number from the costumes found in the costumes folder of the sprite; an integer
+- `size`: the percentage of the size of the original costume; an integer
+- `visible`: whether the sprite’s costume is visible on the stage or not; a boolean
+- `penDown`: whether the sprite draws when moved around the stage; a boolean
